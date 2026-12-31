@@ -6,7 +6,7 @@ Intelligent Financial Management, Accounting Analysis & Reporting Platform
 
 <p align="center">
   <img
-    src="docs/screenshots/arot-finance-cover.png"
+    src="arot-finance-cover.png"
     alt="AROT Finance Intelligence - Financial Management and Reporting"
     width="100%"
   />
