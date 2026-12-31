@@ -44,10 +44,7 @@ AROT FINANCE INTELLIGENCE centralise les données comptables de Sage 100 V15 pou
 - Financial Reporting
 - Financial Analysis (FRNG, BFR, TN and Financial Ratios)
 
-<p align="center">
-  <img src="docs/screenshots/arot-finance-cover.png"
-       alt="Main financial dashboard" width="90%" />
-</p>
+
 
 <p align="center">
   <em>AROT — Finance, Accounting & Management Intelligence</em>
