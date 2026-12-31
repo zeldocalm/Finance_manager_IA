@@ -354,6 +354,67 @@ Capitaux propres / Total bilan
 
 Le calcul fiable de ces indicateurs nécessite les soldes de bilan, les comptes d'ouverture et une classification validée des comptes comptables.
 
+
+
+<h2 align="center">APPLICATION SCREENSHOTS</h2>
+<p align="center">
+  Découvrez les principales interfaces d'AROT FINANCE INTELLIGENCE.
+</p>
+
+---
+
+<h3 align="center">1. Dashboard principal</h3>
+<p align="center">
+  <img src="docs/screenshots/dashboard.png"
+       alt="Dashboard AROT Finance Intelligence"
+       width="100%" />
+</p>
+
+<h3 align="center">2. Balance générale</h3>
+<p align="center">
+  <img src="docs/screenshots/balance.png"
+       alt="Module Balance générale"
+       width="100%" />
+</p>
+
+<h3 align="center">3. Balance TVA</h3>
+<p align="center">
+  <img src="docs/screenshots/balance_tva.png"
+       alt="Module Balance TVA"
+       width="100%" />
+</p>
+
+<h3 align="center">4. Budget prévisionnel</h3>
+<p align="center">
+  <img src="docs/screenshots/budget.png"
+       alt="Module Budget prévisionnel"
+       width="100%" />
+</p>
+
+<h3 align="center">5. Reporting financier</h3>
+<p align="center">
+  <img src="docs/screenshots/reporting.png"
+       alt="Module Reporting financier"
+       width="100%" />
+</p>
+
+<h3 align="center">6. Analyse financière</h3>
+<p align="center">
+  <img src="docs/screenshots/analyse_financiere.png"
+       alt="Module Analyse financière"
+       width="100%" />
+</p>
+
+---
+
+<p align="center">
+  <strong>AROT FINANCE INTELLIGENCE</strong><br/>
+  Financial Management • Accounting • Business Intelligence
+</p>
+
+
+
+
 Capture d'écran :
 
 
