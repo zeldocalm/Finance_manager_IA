@@ -400,57 +400,8 @@ Git / GitHub
 
 Versionnement et documentation
 
-6. Structure du projet
 
-AROT_FINANCE_INTELLIGENCE/
-│
-├── dashboard.py
-├── Synsage.py
-├── balance.py
-├── grand_livre.py
-├── compte_resultat.py
-├── balance_tva.py
-├── tresorerie.py
-├── budget.py
-├── reporting.py
-├── analyse_financiere.py
-├── parametre.py
-│
-├── AROT_FINANCE.db
-│
-├── docs/
-│   └── screenshots/
-│       ├── dashboard.png
-│       ├── balance.png
-│       ├── grand_livre.png
-│       ├── balance_tva.png
-│       ├── budget.png
-│       ├── reporting.png
-│       └── analyse_financiere.png
-│
-├── requirements.txt
-├── .gitignore
-└── README.md
-
-7. Base de données SQLite
-
-La base locale AROT_FINANCE.db contient notamment :
-
-comptes : référentiel des comptes synchronisés.
-
-journaux : référentiel des journaux.
-
-ecritures : écritures comptables récupérées depuis Sage.
-
-synchronisation : historique des synchronisations.
-
-configuration_comptes : correspondances des comptes analytiques.
-
-budget_previsionnel : prévisions budgétaires.
-
-Les données de simulation éventuelles doivent être séparées des données comptables réelles.
-
-8. Installation et configuration
+ Installation et configuration
 
 Prérequis
 
