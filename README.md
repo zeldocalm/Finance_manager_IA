@@ -365,42 +365,42 @@ Le calcul fiable de ces indicateurs nécessite les soldes de bilan, les comptes 
 
 <h3 align="center">1. Dashboard principal</h3>
 <p align="center">
-  <img src="docs/screenshots/dashboard.png"
+  <img src="docs/screenshots/dashboard.PNG"
        alt="Dashboard AROT Finance Intelligence"
        width="100%" />
 </p>
 
 <h3 align="center">2. Balance générale</h3>
 <p align="center">
-  <img src="docs/screenshots/balance.png"
+  <img src="docs/screenshots/balance.PNG"
        alt="Module Balance générale"
        width="100%" />
 </p>
 
 <h3 align="center">3. Balance TVA</h3>
 <p align="center">
-  <img src="docs/screenshots/balance_tva.png"
+  <img src="docs/screenshots/balance_tva.PNG"
        alt="Module Balance TVA"
        width="100%" />
 </p>
 
 <h3 align="center">4. Budget prévisionnel</h3>
 <p align="center">
-  <img src="docs/screenshots/budget.png"
+  <img src="docs/screenshots/budget.PNG"
        alt="Module Budget prévisionnel"
        width="100%" />
 </p>
 
 <h3 align="center">5. Reporting financier</h3>
 <p align="center">
-  <img src="docs/screenshots/reporting.png"
+  <img src="docs/screenshots/reporting.PNG"
        alt="Module Reporting financier"
        width="100%" />
 </p>
 
 <h3 align="center">6. Analyse financière</h3>
 <p align="center">
-  <img src="docs/screenshots/analyse_financiere.png"
+  <img src="docs/screenshots/analyse_financiere.PNG"
        alt="Module Analyse financière"
        width="100%" />
 </p>
@@ -414,8 +414,6 @@ Le calcul fiable de ces indicateurs nécessite les soldes de bilan, les comptes 
 
 
 
-
-Capture d'écran :
 
 
 
